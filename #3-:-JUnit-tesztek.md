@@ -1,21 +1,21 @@
 # Az elvégzett munka
 ## Class: Field
 A tesztosztály neve: TestField
-_stepOffTest_: lelépés a Field-ről.
-_addNewItemOnNonHoleTest_: második Item hozzáadása úgy, hogy az első nem Hole (vagyis tényleg hozzáadódik)
-_addNewItemOnHoleTest_: második Item hozzáadása úgy, hogy az első Hole (vagyis elnyelődik)
-_addNewNullItem_: null Item hozzáadása
-_stepToNeighbourWithClosedOwnWall_: következő Field-re lépési kísérlet saját Door nélküli Wall akadályjal
-_stepToNeighbourWithOpenedOwnWall_: következő Field-re lépési kísérlet zárt és nyitott Door-ral rendelkező saját Wall akadályjal.
-_stepToNeighbourWithClosedAndOpenedOtherWall_:   következő Field-re lépési kísérlet zárt és nyitott Door-ral rendelkező szomszéd Wall akadályjal.
-_stepAtTheVoidWithoutWall_: nemlétező Field-re lépési kísérlet Wall nélkül.
-_stepToOtherFieldThroughStargate_: másik Field-re lépés Stargate-en keresztül.
-_performPickWithoutItem_: Item felvételi kísérlet tárgy nélkül.
-_performPickWithNonPickableAndPickableItem_: Item felvétel felvehető és nem felvehető tárgyal.
-_stepOnWithRemovableItem_: rálépés rálépésre törlődő Item-re
-_stepOnWithUnremovableItem_: rálépés nem törlődő Item-re.
-_testDraw_: kirajzolás tesztje.
-Menet közben talált hibák javítva.
+1_stepOffTest_: lelépés a Field-ről.
+2_addNewItemOnNonHoleTest_: második Item hozzáadása úgy, hogy az első nem Hole (vagyis tényleg hozzáadódik)
+3_addNewItemOnHoleTest_: második Item hozzáadása úgy, hogy az első Hole (vagyis elnyelődik)
+4_addNewNullItem_: null Item hozzáadása
+5_stepToNeighbourWithClosedOwnWall_: következő Field-re lépési kísérlet saját Door nélküli Wall akadályjal
+6_stepToNeighbourWithOpenedOwnWall_: következő Field-re lépési kísérlet zárt és nyitott Door-ral rendelkező saját Wall akadályjal.
+7_stepToNeighbourWithClosedAndOpenedOtherWall_:   következő Field-re lépési kísérlet zárt és nyitott Door-ral rendelkező szomszéd Wall akadályjal.
+8_stepAtTheVoidWithoutWall_: nemlétező Field-re lépési kísérlet Wall nélkül.
+9_stepToOtherFieldThroughStargate_: másik Field-re lépés Stargate-en keresztül.
+10_performPickWithoutItem_: Item felvételi kísérlet tárgy nélkül.
+11_performPickWithNonPickableAndPickableItem_: Item felvétel felvehető és nem felvehető tárgyal.
+12_stepOnWithRemovableItem_: rálépés rálépésre törlődő Item-re
+13_stepOnWithUnremovableItem_: rálépés nem törlődő Item-re.
+14_testDraw_: kirajzolás tesztje.
+15Menet közben talált hibák javítva.
 
 ## Class: Wall
 A tesztosztály neve: TestWall
