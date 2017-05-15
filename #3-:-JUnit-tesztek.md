@@ -1,8 +1,8 @@
 # Az elvégzett munka
 ## Class: Field
-A tesztosztály neve: TestField
-1_stepOffTest_: lelépés a Field-ről.
-2_addNewItemOnNonHoleTest_: második Item hozzáadása úgy, hogy az első nem Hole (vagyis tényleg hozzáadódik)
+A tesztosztály neve: TestField  
+_stepOffTest_: lelépés a Field-ről.  
+_addNewItemOnNonHoleTest_: második Item hozzáadása úgy, hogy az első nem Hole (vagyis tényleg hozzáadódik)
 3_addNewItemOnHoleTest_: második Item hozzáadása úgy, hogy az első Hole (vagyis elnyelődik)
 4_addNewNullItem_: null Item hozzáadása
 5_stepToNeighbourWithClosedOwnWall_: következő Field-re lépési kísérlet saját Door nélküli Wall akadályjal
