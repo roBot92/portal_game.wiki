@@ -1,6 +1,6 @@
 # Az elvégzett munka
 ## Class: Field
-A tesztosztály neve: TestField  
+A tesztosztály neve: **TestField  **
 _stepOffTest_: lelépés a Field-ről.  
 _addNewItemOnNonHoleTest_: második Item hozzáadása úgy, hogy az első nem Hole (vagyis tényleg hozzáadódik)  
 _addNewItemOnHoleTest_: második Item hozzáadása úgy, hogy az első Hole (vagyis elnyelődik)  
@@ -18,22 +18,22 @@ _testDraw_: kirajzolás tesztje.
 Menet közben talált hibák javítva.
 
 ## Class: Wall
-A tesztosztály neve: TestWall
-_getWormHoleExitOnSpecialWall_: féreglyuk kijárat hívás erre alkalmas Wall-on.
-_getWormholeExitOnNonSpecialWall_: féreglyuk kijárat hívás erre nem alkalmas Wall-on.
-_checkDoorWithoutDoor_: Door állapotának ellenőrzése Door nélküli Wall-on.
-_checkDoorWithDoor_: Door állapotának ellenőrzése Door-ral rendelkező Wall-on.
-_setGateOnNonSpecialWall_: Stargate állítása erre nem alkalmas Wall-on.
-_setGateOnSpecialWall_: Stargate állítása erre alkalmas Wall-on.
-_drawRegularWall_: sima Wall rajzolása
-_drawDoor_: Door-ral rendelkező Wall rajzolása
-_drawStargate_: aktív Stargate-tel rendelkező Wall rajzolása
+A tesztosztály neve: **TestWall**  
+_getWormHoleExitOnSpecialWall_: féreglyuk kijárat hívás erre alkalmas Wall-on.  
+_getWormholeExitOnNonSpecialWall_: féreglyuk kijárat hívás erre nem alkalmas Wall-on.  
+_checkDoorWithoutDoor_: Door állapotának ellenőrzése Door nélküli Wall-on.  
+_checkDoorWithDoor_: Door állapotának ellenőrzése Door-ral rendelkező Wall-on.  
+_setGateOnNonSpecialWall_: Stargate állítása erre nem alkalmas Wall-on.  
+_setGateOnSpecialWall_: Stargate állítása erre alkalmas Wall-on.  
+_drawRegularWall_: sima Wall rajzolása  
+_drawDoor_: Door-ral rendelkező Wall rajzolása  
+_drawStargate_: aktív Stargate-tel rendelkező Wall rajzolása  
 
 ## Class: Scale
-A tesztosztály neve: TestScale
-_stepOnTest_: rálépés kétszer, másodikra nyitás
-_onStepOffAction_: lelépés kétszer, másodikra zárás
-_dropOnTest_: rádobás kétszer, másodikra nyitás
+A tesztosztály neve: **TestScale**
+_stepOnTest_: rálépés kétszer, másodikra nyitás  
+_onStepOffAction_: lelépés kétszer, másodikra zárás  
+_dropOnTest_: rádobás kétszer, másodikra nyitás  
 
 # Eredmény:
 Parancs: mvn clean test
