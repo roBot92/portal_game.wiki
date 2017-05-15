@@ -1,1 +1,4 @@
-72974d90388092f13d79c66da0bef2b8aeef72ba
+# Az elvégzett munka
+## Tesztelt osztály: Field
+## Tesztosztály neve: TestField
+### stepOffTest
