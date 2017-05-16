@@ -1,6 +1,6 @@
 # Az elvégzett munka
 ## Class: Field
-A tesztosztály neve: **TestField  **  
+A tesztosztály neve: **TestField**  
 _stepOffTest_: lelépés a Field-ről.  
 _addNewItemOnNonHoleTest_: második Item hozzáadása úgy, hogy az első nem Hole (vagyis tényleg hozzáadódik)  
 _addNewItemOnHoleTest_: második Item hozzáadása úgy, hogy az első Hole (vagyis elnyelődik)  
@@ -30,7 +30,7 @@ _drawDoor_: Door-ral rendelkező Wall rajzolása
 _drawStargate_: aktív Stargate-tel rendelkező Wall rajzolása  
 
 ## Class: Scale
-A tesztosztály neve: **TestScale**
+A tesztosztály neve: **TestScale**  
 _stepOnTest_: rálépés kétszer, másodikra nyitás  
 _onStepOffAction_: lelépés kétszer, másodikra zárás  
 _dropOnTest_: rádobás kétszer, másodikra nyitás  
