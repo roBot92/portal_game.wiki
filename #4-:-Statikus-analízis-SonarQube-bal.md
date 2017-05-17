@@ -1,4 +1,4 @@
-# SonarQube beüzemelése
+![hehe](D:\Boti\Spanyolország\DSCN1442.JPG)# SonarQube beüzemelése
 Először kialakítottam a git projekthez az Eclipse környezetet.
 Letöltöttem a SonarQube-ot és futtattam a gépemen.
 A SonarQube egy komplett kódminőséget menedzselő platform, amely képes ellenőrizni kódolási konvenciókat, duplikált kódot, teszt fedettséget, kód komplexitást, potenciális hibákat és sebezhetőségeket.
