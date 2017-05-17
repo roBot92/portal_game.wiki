@@ -1,4 +1,4 @@
-### JaCoCo  
+## JaCoCo  
 
 JUnit tesztek kódlefedettségének mérésére a JaCoCo eszközt használtam.
 A JaCoCo muködéséhez az alábbi kódrészleteket kell a pom.xml fájlba illeszteni.  
@@ -54,5 +54,43 @@ Az elkészült jelentést megtekinthetjük a /target/site/jacoco mappában talá
 
 ![](https://drive.google.com/file/d/0B72EnPHFtcxoRlVWbENHV2ptV00/view?usp=sharing)
 
-### Tesztlefedettség alapján tesztkészlet bővítése
+## Tesztlefedettség alapján tesztkészlet bővítése
+A következő tesztosztályokat ill. teszteket készítettem el:  
+### TestStargate  
+wormHoleWithNoExitTest  
+wormHoleWithExitTest
+### TestHole  
+onStepActionTest  
+onDropActionTest  
+### TestZPM  
+onStepActionTest  
+### TestBullet  
+firingTest  
+### TestWall  
+setGateOnSpecialWall (kiegészítés)  
+drawRegularWall  (kiegészítés)  
+### TestReplicator  
+collectZPMTest  
+dieTest  
+stepTest  
+canNotStepTest  
+### TestMaze  
+addRandomZPMTest  
+addPlayerToCornerTest  
+addZPMTest  
+addBoxTest  
+addWallTest  
+addHoleTest  
+addWallWithDoorTest  
+### TestPlayer  
+stepTest  
+turnTest  
+pickUpTest  
+putDownTest  
+collectZPMTest  
+dieTest  
+changeBulletTypeTest  
+
+
+
 
