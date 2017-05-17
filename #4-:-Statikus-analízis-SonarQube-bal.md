@@ -32,7 +32,9 @@ Ezután megnyitva a https://localhost:9000 URL-t a böngészőben megjelennek a 
 Látható, hogy 27 bug, 105 code smell és 7 vulnerability keletkezett.
 Itt meg tudjuk nézni, hogy hol van a hiba a projekten, mi a hiba, és még javaslatot is kapunk a hiba javítására.
 
-# Hibák javítása![](https://github.com/KZsolt11/ivt-lab/blob/master/18575260_1461846547201548_1297337446_o.png)
+![](https://github.com/KZsolt11/ivt-lab/blob/master/18575260_1461846547201548_1297337446_o.png)
+
+# Hibák javítása
 
 Összesen 30 hibát javítottam ki a kódban.
 9 bug-ot és 21 code smell-t.
