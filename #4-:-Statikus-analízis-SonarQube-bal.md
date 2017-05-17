@@ -58,3 +58,5 @@ Controller osztály:
 Field osztály:
 * getNexzField metódusban két helyen is "== false" ellenőrzés helyett '!' operátor használata
 * performPick metódusban üres else ág volt, amely felesleges a kódban
+
+![](https://github.com/Farkas25/ivt-lab/blob/master/sonarqube1.png)
