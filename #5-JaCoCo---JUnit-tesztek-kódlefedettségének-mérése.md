@@ -58,49 +58,49 @@ Az elkészült jelentést megtekinthetjük a **/target/site/jacoco** mappában t
 
 A következő tesztosztályokat ill. teszteket készítettem el:  
 
-### TestStargate  
-
-wormHoleWithNoExitTest  
-wormHoleWithExitTest
+### TestStargate 
+ 
+* wormHoleWithNoExitTest  
+* wormHoleWithExitTest
 ### TestHole  
 
-onStepActionTest  
-onDropActionTest  
+* onStepActionTest  
+* onDropActionTest  
 ### TestZPM  
 
-onStepActionTest  
+* onStepActionTest  
 ### TestBullet  
 
-firingTest  
+* firingTest  
 
 ### TestWall  
 
-setGateOnSpecialWall (kiegészítés)  
-drawRegularWall  (kiegészítés)  
+* setGateOnSpecialWall (kiegészítés)  
+* drawRegularWall  (kiegészítés)  
 ### TestReplicator  
 
-collectZPMTest  
-dieTest  
-stepTest  
-canNotStepTest  
+* collectZPMTest  
+* dieTest  
+* stepTest  
+* canNotStepTest  
 ### TestMaze  
 
-addRandomZPMTest  
-addPlayerToCornerTest  
-addZPMTest  
-addBoxTest  
-addWallTest  
-addHoleTest  
-addWallWithDoorTest  
+* addRandomZPMTest  
+* addPlayerToCornerTest  
+* addZPMTest  
+* addBoxTest  
+* addWallTest  
+* addHoleTest  
+* addWallWithDoorTest  
 ### TestPlayer  
 
-stepTest  
-turnTest  
-pickUpTest  
-putDownTest  
-collectZPMTest  
-dieTest  
-changeBulletTypeTest  
+* stepTest  
+* turnTest  
+* pickUpTest  
+* putDownTest  
+* collectZPMTest  
+* dieTest  
+* changeBulletTypeTest  
 
 
 
