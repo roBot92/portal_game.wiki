@@ -48,9 +48,9 @@ A build/plugins tagen belülre:
 </rules>  
 </configuration>  
 ````````````
-A Maven plugin csak bizonyos fázisokban aktiválódik, így a parancssorból mvn verify segítségével futtatva fog
+A Maven plugin csak bizonyos fázisokban aktiválódik, így a parancssorból **mvn verify** segítségével futtatva fog
 elindulni a fedettség mérése a tesztfuttatások során.  
-Az elkészült jelentést megtekinthetjük a /target/site/jacoco mappában található index.html-ban.  
+Az elkészült jelentést megtekinthetjük a **/target/site/jacoco** mappában található **index.html**-ben.  
 
 ![](https://raw.githubusercontent.com/miti01/Graf/master/jacoco.JPG)
 
