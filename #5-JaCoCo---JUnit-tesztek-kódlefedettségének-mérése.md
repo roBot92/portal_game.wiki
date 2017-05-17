@@ -55,6 +55,7 @@ Az elkészült jelentést megtekinthetjük a /target/site/jacoco mappában talá
 ## Tesztlefedettség alapján tesztkészlet bővítése  
 
 A következő tesztosztályokat ill. teszteket készítettem el:  
+
 ### TestStargate  
 
 wormHoleWithNoExitTest  
@@ -69,6 +70,7 @@ onStepActionTest
 ### TestBullet  
 
 firingTest  
+
 ### TestWall  
 
 setGateOnSpecialWall (kiegészítés)  
