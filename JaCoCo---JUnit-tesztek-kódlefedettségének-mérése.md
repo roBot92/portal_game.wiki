@@ -48,6 +48,7 @@ A build/plugins tagen belülre:
 ````````````************************************************************************************************
 A Maven plugin csak bizonyos fázisokban aktiválódik, így a parancssorból mvn verify segítségével futtatva fog
 elindulni a fedettség mérése a tesztfuttatások során.  
-Az elkészült jelentést megtekinthetjük a /target/site/jacoco mappában található index.html-ban.
+Az elkészült jelentést megtekinthetjük a /target/site/jacoco mappában található index.html-ban.  
+
 ![JaCoCo](https://drive.google.com/file/d/0B72EnPHFtcxoRlVWbENHV2ptV00/view?usp=sharing)
 
