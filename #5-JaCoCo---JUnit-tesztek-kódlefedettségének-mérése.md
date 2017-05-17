@@ -53,26 +53,34 @@ elindulni a fedettség mérése a tesztfuttatások során.
 Az elkészült jelentést megtekinthetjük a /target/site/jacoco mappában található index.html-ban.  
 
 ## Tesztlefedettség alapján tesztkészlet bővítése  
+
 A következő tesztosztályokat ill. teszteket készítettem el:  
 ### TestStargate  
+
 wormHoleWithNoExitTest  
 wormHoleWithExitTest
 ### TestHole  
+
 onStepActionTest  
 onDropActionTest  
 ### TestZPM  
+
 onStepActionTest  
 ### TestBullet  
+
 firingTest  
 ### TestWall  
+
 setGateOnSpecialWall (kiegészítés)  
 drawRegularWall  (kiegészítés)  
 ### TestReplicator  
+
 collectZPMTest  
 dieTest  
 stepTest  
 canNotStepTest  
 ### TestMaze  
+
 addRandomZPMTest  
 addPlayerToCornerTest  
 addZPMTest  
@@ -81,6 +89,7 @@ addWallTest
 addHoleTest  
 addWallWithDoorTest  
 ### TestPlayer  
+
 stepTest  
 turnTest  
 pickUpTest  
