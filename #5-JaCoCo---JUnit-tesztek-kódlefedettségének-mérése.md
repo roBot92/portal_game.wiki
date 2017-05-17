@@ -1,3 +1,5 @@
+### JaCoCo  
+
 JUnit tesztek kódlefedettségének mérésére a JaCoCo eszközt használtam.
 A JaCoCo muködéséhez az alábbi kódrészleteket kell a pom.xml fájlba illeszteni.  
 A dependencies tagen belülre:
@@ -52,5 +54,5 @@ Az elkészült jelentést megtekinthetjük a /target/site/jacoco mappában talá
 
 ![](https://drive.google.com/file/d/0B72EnPHFtcxoRlVWbENHV2ptV00/view?usp=sharing)
 
-asd
+### Tesztlefedettség alapján tesztkészlet bővítése
 
