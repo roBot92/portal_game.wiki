@@ -52,5 +52,5 @@ Az elkészült jelentést megtekinthetjük a /target/site/jacoco mappában talá
 
 ![](https://raw.githubusercontent.com/miti01/Graf/master/jacoco.JPG)
 
-
+asd
 
