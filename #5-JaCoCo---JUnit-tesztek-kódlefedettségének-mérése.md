@@ -50,6 +50,6 @@ A Maven plugin csak bizonyos fázisokban aktiválódik, így a parancssorból mv
 elindulni a fedettség mérése a tesztfuttatások során.  
 Az elkészült jelentést megtekinthetjük a /target/site/jacoco mappában található index.html-ban.  
  
-![](https://drive.google.com/file/d/0B72EnPHFtcxoRlVWbENHV2ptV00/view?usp=sharing)
+![](https://github.com/miti01/Graf/blob/master/jacoco.JPG)
 
 
