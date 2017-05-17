@@ -1,4 +1,4 @@
-## JaCoCo  
+## JaCoCo  #
 
 JUnit tesztek kódlefedettségének mérésére a JaCoCo eszközt használtam.
 A JaCoCo muködéséhez az alábbi kódrészleteket kell a pom.xml fájlba illeszteni.  
@@ -52,7 +52,7 @@ A Maven plugin csak bizonyos fázisokban aktiválódik, így a parancssorból mv
 elindulni a fedettség mérése a tesztfuttatások során.  
 Az elkészült jelentést megtekinthetjük a /target/site/jacoco mappában található index.html-ban.  
 
-## Tesztlefedettség alapján tesztkészlet bővítése  
+## Tesztlefedettség alapján tesztkészlet bővítése#  
 
 A következő tesztosztályokat ill. teszteket készítettem el:  
 
